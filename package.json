@@ -18,6 +18,6 @@
   "homepage": "https://github.com/anuran-roy/keploy-task-4#readme",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.18.2"
+    "express": "^4.22.0"
   }
 }
